@@ -1,0 +1,42 @@
+{
+  "name": "pulse-news-page-info",
+  "version": "1.0.5",
+  "private": true,
+  "engines": {
+    "node": ">=22.14.0 <23"
+  },
+  "scripts": {
+    "start": "heft start --nobrowser",
+    "test": "node --experimental-strip-types --test tests/*.test.cjs",
+    "build": "heft build --clean --production && heft package-solution --production"
+  },
+  "dependencies": {
+    "@microsoft/sp-component-base": "1.22.2",
+    "@microsoft/sp-core-library": "1.22.2",
+    "@microsoft/sp-http": "1.22.2",
+    "@microsoft/sp-webpart-base": "1.22.2",
+    "react": "17.0.1",
+    "react-dom": "17.0.1",
+    "tslib": "2.3.1"
+  },
+  "devDependencies": {
+    "@microsoft/eslint-config-spfx": "1.22.2",
+    "@microsoft/eslint-plugin-spfx": "1.22.2",
+    "@microsoft/sp-module-interfaces": "1.22.2",
+    "@microsoft/spfx-heft-plugins": "1.22.2",
+    "@microsoft/spfx-web-build-rig": "1.22.2",
+    "@rushstack/eslint-config": "4.5.2",
+    "@rushstack/heft": "1.1.2",
+    "@types/react": "17.0.45",
+    "@types/react-dom": "17.0.17",
+    "@typescript-eslint/parser": "8.46.2",
+    "eslint": "8.57.1",
+    "eslint-plugin-react-hooks": "4.3.0",
+    "typescript": "~5.8.0"
+  },
+  "overrides": {
+    "@rushstack/heft": "1.1.2",
+    "react": "17.0.1",
+    "react-dom": "17.0.1"
+  }
+}

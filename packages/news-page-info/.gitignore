@@ -1,0 +1,11 @@
+node_modules/
+dist/
+lib/
+lib-commonjs/
+lib-dts/
+temp/
+.heft/
+release/
+sharepoint/solution/
+*.scss.ts
+*.log

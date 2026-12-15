@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "52b55ce7-4be2-48da-94e1-89df9e6fc575",
+  "alias": "NewsPageInfoWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Advanced" },
+      "title": { "default": "News Page Info" },
+      "description": { "default": "Shows the publish date, author, and category from the current FH news page." },
+      "officeFabricIconFontName": "News",
+      "properties": {}
+    }
+  ]
+}

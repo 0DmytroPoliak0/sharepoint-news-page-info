@@ -1,0 +1,69 @@
+.root {
+  container-type: inline-size;
+  color: var(--news-page-info-text, #605e5c);
+  // Match the Brand Center font slot used by normal text in the SharePoint Text web part.
+  font-family: var(--fontFamilyCustomFont800, var(--fontFamilyBase, inherit));
+  font-size: var(--fontSizeBase400, 1.0625rem);
+  font-weight: var(--fontWeightRegular, 400);
+  font-style: var(--fontStyleRegular, normal);
+  line-height: var(--lineHeightBase400, 1.45);
+  overflow-wrap: anywhere;
+}
+
+.metadata {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  // Match the inset measured against the adjacent SharePoint Text web part.
+  padding-inline: 10px;
+}
+
+.byline {
+  min-width: 0;
+}
+
+.separator {
+  margin-inline: 0.25em;
+}
+
+.author a {
+  color: var(--news-page-info-link, #005a9e);
+  text-decoration: underline;
+}
+
+.author a:hover,
+.author a:focus-visible {
+  color: var(--news-page-info-link-hover, #004578);
+}
+
+.categories {
+  min-width: 0;
+  margin-inline-start: auto;
+  text-align: end;
+}
+
+.editorMessage {
+  margin: 0.25rem 0 0;
+}
+
+// Use the web part width so SharePoint's narrow columns stack even on desktop.
+@container (max-width: 31rem) {
+  .metadata {
+    display: block;
+  }
+
+  .byline time,
+  .author,
+  .categories {
+    display: block;
+  }
+
+  .separator {
+    display: none;
+  }
+
+  .categories {
+    margin-inline-start: 0;
+    text-align: start;
+  }
+}

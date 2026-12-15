@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "FraserHealth Pulse News Page Info",
+    "id": "d167d764-7c6d-4d76-a7c2-6b21633fe58f",
+    "version": "1.0.0.5",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "features": [
+      {
+        "title": "Pulse News Page Info",
+        "description": "Installs the News Page Info web part.",
+        "id": "c1debd8d-fe10-4d44-b57a-6b3eb62c0602",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/pulse-news-page-info.sppkg"
+  }
+}
